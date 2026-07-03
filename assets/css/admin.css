@@ -1,0 +1,277 @@
+/**
+ * Smart Internal Link Finder - admin styles.
+ *
+ * RTL aware via logical properties. Honors prefers-reduced-motion.
+ */
+
+.silf-wrap {
+	max-width: 1100px;
+}
+
+.silf-title {
+	display: flex;
+	align-items: center;
+	gap: 8px;
+}
+
+.silf-title .dashicons {
+	font-size: 28px;
+	width: 28px;
+	height: 28px;
+}
+
+.silf-subtitle {
+	color: #50575e;
+	font-size: 14px;
+	margin-top: 0;
+}
+
+.silf-inline-notice {
+	margin: 12px 0;
+}
+
+.silf-section-title {
+	margin-top: 28px;
+}
+
+.silf-card {
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 20px;
+	box-shadow: 0 1px 2px rgba(0, 0, 0, 0.04);
+}
+
+.silf-cards {
+	display: grid;
+	grid-template-columns: repeat(auto-fill, minmax(180px, 1fr));
+	gap: 16px;
+	margin-top: 20px;
+}
+
+.silf-cards .silf-card {
+	display: flex;
+	flex-direction: column;
+	align-items: flex-start;
+	gap: 4px;
+	border-inline-start: 4px solid #c3c4c7;
+}
+
+.silf-cards .silf-card .dashicons {
+	font-size: 22px;
+	width: 22px;
+	height: 22px;
+	color: #646970;
+}
+
+.silf-card-value {
+	font-size: 30px;
+	font-weight: 700;
+	line-height: 1.2;
+	color: #1d2327;
+}
+
+.silf-card-label {
+	color: #50575e;
+	font-size: 13px;
+}
+
+.silf-card--good { border-inline-start-color: #00a32a; }
+.silf-card--good .dashicons { color: #00a32a; }
+.silf-card--bad { border-inline-start-color: #d63638; }
+.silf-card--bad .dashicons { color: #d63638; }
+.silf-card--warn { border-inline-start-color: #dba617; }
+.silf-card--warn .dashicons { color: #dba617; }
+.silf-card--info { border-inline-start-color: #7c3aed; }
+.silf-card--info .dashicons { color: #7c3aed; }
+
+.silf-empty-state {
+	text-align: center;
+	margin-top: 24px;
+	padding: 48px 24px;
+}
+
+.silf-empty-state .dashicons {
+	font-size: 48px;
+	width: 48px;
+	height: 48px;
+	color: #2271b1;
+}
+
+.silf-empty-state h2 {
+	margin: 12px 0 4px;
+}
+
+.silf-score-row {
+	display: flex;
+	flex-wrap: wrap;
+	align-items: center;
+	gap: 28px;
+	margin-top: 20px;
+	background: #fff;
+	border: 1px solid #dcdcde;
+	border-radius: 10px;
+	padding: 24px;
+}
+
+.silf-score {
+	--silf-score: 0;
+	position: relative;
+	width: 140px;
+	height: 140px;
+	border-radius: 50%;
+	display: flex;
+	flex-direction: column;
+	align-items: center;
+	justify-content: center;
+	background:
+		radial-gradient(closest-side, #fff 78%, transparent 79% 100%),
+		conic-gradient(#2271b1 calc(var(--silf-score) * 1%), #e0e0e0 0);
+	flex-shrink: 0;
+}
+
+.silf-score-value {
+	font-size: 30px;
+	font-weight: 700;
+	color: #1d2327;
+}
+
+.silf-score-label {
+	font-size: 12px;
+	color: #50575e;
+}
+
+.silf-score-meta p {
+	margin: 4px 0;
+}
+
+.silf-actions {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	margin-top: 12px;
+}
+
+.silf-scanner {
+	margin-top: 20px;
+}
+
+.silf-scanner-controls {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 10px;
+	margin-bottom: 18px;
+}
+
+.silf-scanner-controls .button .dashicons {
+	vertical-align: middle;
+	margin-inline-end: 2px;
+}
+
+.silf-progress-wrap {
+	margin-top: 8px;
+}
+
+.silf-progress {
+	width: 100%;
+	height: 18px;
+	background: #e0e0e0;
+	border-radius: 999px;
+	overflow: hidden;
+}
+
+.silf-progress-fill {
+	display: block;
+	height: 100%;
+	width: 0;
+	background: linear-gradient(90deg, #2271b1, #7c3aed);
+	transition: width 240ms ease;
+}
+
+.silf-progress-meta {
+	display: flex;
+	justify-content: space-between;
+	margin-top: 8px;
+	font-size: 13px;
+	color: #50575e;
+}
+
+.silf-status {
+	font-weight: 600;
+}
+
+.silf-report-table .silf-num,
+.silf-suggestions-table .silf-num,
+.silf-orphans-table .silf-num {
+	text-align: end;
+}
+
+.silf-summary-line {
+	margin: 12px 0;
+	color: #50575e;
+}
+
+.silf-settings hr {
+	margin: 28px 0 16px;
+}
+
+.silf-checkbox-row {
+	display: inline-flex;
+	align-items: center;
+	gap: 6px;
+	margin: 2px 12px 2px 0;
+}
+
+.silf-unit {
+	color: #646970;
+	margin-inline-start: 4px;
+}
+
+.silf-filters {
+	display: flex;
+	flex-wrap: wrap;
+	gap: 8px;
+	align-items: center;
+	margin: 16px 0;
+}
+
+.silf-badge {
+	display: inline-block;
+	padding: 2px 8px;
+	border-radius: 999px;
+	font-size: 12px;
+	font-weight: 600;
+}
+
+.silf-badge--high {
+	background: #d1fae5;
+	color: #065f46;
+}
+
+.silf-badge--medium {
+	background: #fef3c7;
+	color: #92400e;
+}
+
+.silf-actions-cell {
+	white-space: nowrap;
+}
+
+.silf-actions-cell .button + .button {
+	margin-inline-start: 4px;
+}
+
+.silf-chart-card {
+	margin-top: 20px;
+}
+
+.silf-chart-card canvas {
+	max-width: 100%;
+	height: auto;
+}
+
+@media (prefers-reduced-motion: reduce) {
+	.silf-progress-fill {
+		transition: none;
+	}
+}
